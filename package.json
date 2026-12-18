@@ -1,0 +1,18 @@
+{
+  "name": "sector10-dwarka-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Sector 10, Dwarka — 1:1 3D Replica (New Delhi)",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.175.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.6"
+  }
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sector 10, Dwarka — 1:1 3D Replica · New Delhi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div id="canvas-container"></div>
+
+    <!-- Loading screen -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="loading-card">
+        <div class="loading-eyebrow">New Delhi · 28.584° N, 77.058° E</div>
+        <h1 class="loading-title">Sector 10, Dwarka</h1>
+        <p class="loading-subtitle">Constructing 1:1 architectural replica…</p>
+        <div class="loading-bar-track">
+          <div id="loading-bar-fill" class="loading-bar-fill"></div>
+        </div>
+        <div id="loading-status" class="loading-status">Initializing rendering engine</div>
+      </div>
+    </div>
+
+    <!-- HUD overlay root -->
+    <div id="hud-root" class="hud-root"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

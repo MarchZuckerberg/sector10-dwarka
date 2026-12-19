@@ -1,146 +1,66 @@
 [
   {
     "id": "metro-station",
-    "name": "Dwarka Sec-10 Metro",
-    "description": "Hero golden-hour view of Dwarka Sector 10 Metro Station, elevated Blue Line viaduct, live trains, and tree-lined avenues.",
-    "target": [
-      -18.9,
-      11.0,
-      362.2
-    ],
-    "camera": [
-      102.0,
-      42.0,
-      482.0
-    ],
+    "name": "Sec-10 Metro & Parking",
+    "description": "Dwarka Sector 10 Metro Station (Blue Line) — pale seafoam ribbed roof, 11-bay cream portal, packed parking lot, and CGHS skyline.",
+    "target": [-18.9, 10.5, 362.2],
+    "camera": [-118.0, 34.0, 498.0],
     "mode": "orbit"
   },
   {
-    "id": "aerial-overview",
-    "name": "Aerial Overview",
-    "description": "Sweeping Sector 10 Dwarka skyline, grid avenues, CGHS blocks, and Blue Line viaduct.",
-    "target": [
-      -35.0,
-      12.0,
-      110.0
-    ],
-    "camera": [
-      360.0,
-      195.0,
-      485.0
-    ],
+    "id": "ramlila-mela",
+    "name": "Dussehra Mela",
+    "description": "Dwarka Sector 10 Ramlila Ground — 221-ft Ravana effigy, twin neon Ferris wheels, festive palace stage, and mela stalls.",
+    "target": [-242.0, 18.0, 310.0],
+    "camera": [-135.0, 38.0, 425.0],
+    "mode": "orbit"
+  },
+  {
+    "id": "welcomhotel-pnb",
+    "name": "Welcomhotel & PNB HQ",
+    "description": "ITC Welcomhotel curved pilaster tower & PNB Corporate Office floating-canopy sandstone headquarters.",
+    "target": [-218.0, 16.0, 505.0],
+    "camera": [-128.0, 36.0, 650.0],
+    "mode": "orbit"
+  },
+  {
+    "id": "district-court",
+    "name": "District Court",
+    "description": "Dwarka District Court Complex — 7-storey interconnected sandstone & cream judicial blocks with twin rotundas.",
+    "target": [168.0, 14.0, 378.0],
+    "camera": [48.0, 38.0, 492.0],
+    "mode": "orbit"
+  },
+  {
+    "id": "hero-cghs",
+    "name": "Hero CGHS Society",
+    "description": "Full-depth Sector 10 CGHS society anchor — boom-barrier entrance gate, guard cabin, recessed 3D balconies, and courtyard park.",
+    "target": [48.0, 14.0, 224.0],
+    "camera": [-20.0, 27.0, 294.0],
     "mode": "orbit"
   },
   {
     "id": "central-market",
-    "name": "Central Market",
-    "description": "Sector 10 Main Market (Central Market) — plazas, eateries, and banks.",
-    "target": [
-      -63.2,
-      8.0,
-      -646.4
-    ],
-    "camera": [
-      61.8,
-      48.0,
-      -501.4
-    ],
-    "mode": "orbit"
-  },
-  {
-    "id": "cghs-row",
-    "name": "CGHS Apartments",
-    "description": "Mass Apartment — typical 7–10 story mid-rise residential society.",
-    "target": [
-      -245.9,
-      16.0,
-      -189.3
-    ],
-    "camera": [
-      -105.9,
-      62.0,
-      -34.3
-    ],
-    "mode": "orbit"
-  },
-  {
-    "id": "tree-avenue",
-    "name": "Tree-Lined Avenue",
-    "description": "Street-level perspective along Road 224.",
-    "target": [
-      405.0,
-      3.5,
-      224.4
-    ],
-    "camera": [
-      417.0,
-      7.5,
-      319.4
-    ],
-    "mode": "orbit"
-  },
-  {
-    "id": "sports-park",
-    "name": "Sports & Parks",
-    "description": "Dwarka Sector 11 Sports Complex — open green recreation ground.",
-    "target": [
-      -230.3,
-      4.0,
-      -752.3
-    ],
-    "camera": [
-      -60.3,
-      78.0,
-      -562.3
-    ],
+    "name": "Central Market Arcade",
+    "description": "Sector 10 Central Market — sandstone arched colonnades, curved oculus pediments, and iconic local plazas.",
+    "target": [92.0, 8.0, -618.0],
+    "camera": [18.0, 24.0, -522.0],
     "mode": "orbit"
   },
   {
     "id": "golok-dham",
-    "name": "Golok Dham",
-    "description": "Golok Dham Temple (Radha Govind Mandir) in Sector 10.",
-    "target": [
-      -60.6,
-      9.0,
-      -213.8
-    ],
-    "camera": [
-      24.4,
-      34.0,
-      -118.8
-    ],
+    "name": "Golok Dham Mandir",
+    "description": "Golok Dham (Radha Govind Mandir) and adjacent Aggarwal Shopping Centre.",
+    "target": [-60.6, 9.0, -213.8],
+    "camera": [-12.0, 24.0, -142.0],
     "mode": "orbit"
   },
   {
-    "id": "welcomhotel",
-    "name": "ITC Welcomhotel",
-    "description": "Landmark hotel precinct near the Blue Line corridor.",
-    "target": [
-      -176.0,
-      14.0,
-      539.6
-    ],
-    "camera": [
-      -56.0,
-      50.0,
-      674.6
-    ],
-    "mode": "orbit"
-  },
-  {
-    "id": "school-campus",
-    "name": "School Campus",
-    "description": "Venkteshwara International School",
-    "target": [
-      57.1,
-      8.0,
-      -24.2
-    ],
-    "camera": [
-      187.1,
-      58.0,
-      120.8
-    ],
+    "id": "aerial-overview",
+    "name": "Aerial Diorama",
+    "description": "Full Sector 10 Dwarka 1:1 skyline — Blue Line viaduct, Dussehra Mela, District Centre, and lush CGHS grid.",
+    "target": [-45.0, 12.0, 210.0],
+    "camera": [-325.0, 200.0, 560.0],
     "mode": "orbit"
   }
 ]

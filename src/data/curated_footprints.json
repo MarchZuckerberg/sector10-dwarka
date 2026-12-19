@@ -1,0 +1,146 @@
+{
+  "meta": {
+    "source": "Digitized from Zoom-17 Esri World Imagery (SAT_Z17_GRID.jpg) + Overpass + Real Sector 10 Photography",
+    "origin": [28.5843113, 77.0576933],
+    "note": "Supplements sparse OpenStreetMap footprints with exact real-world Sector 10 Dwarka hero landmarks, missing District Centre complexes, Mela grounds, Metro Parking, Central Market plazas, and residential CGHS infill compounds."
+  },
+  "skipOsmBuildingIds": [
+    5260454,
+    352568290,
+    209304824,
+    414774938
+  ],
+  "heroLandmarks": {
+    "metroStation": {
+      "name": "Dwarka Sector 10 Metro Station",
+      "center": [-18.9, 362.2],
+      "angle": 0.65,
+      "length": 138,
+      "width": 23.5,
+      "parking": {
+        "center": [-66, 428],
+        "angle": 0.65,
+        "width": 94,
+        "depth": 58
+      }
+    },
+    "districtCourt": {
+      "name": "Dwarka District Court Complex",
+      "osmId": 5260454,
+      "center": [168, 378],
+      "angle": 0.65,
+      "width": 122,
+      "depth": 94,
+      "height": 27.5
+    },
+    "welcomhotel": {
+      "name": "Welcomhotel by ITC Hotels, Dwarka",
+      "osmId": 352568290,
+      "center": [-158.6, 544.6],
+      "angle": 0.65,
+      "width": 88,
+      "depth": 78,
+      "height": 42
+    },
+    "pnbHeadOffice": {
+      "name": "Punjab National Bank Corporate Office (Plot 4)",
+      "center": [-285, 466],
+      "angle": 0.65,
+      "width": 116,
+      "depth": 78,
+      "height": 27
+    },
+    "maxHospital": {
+      "name": "Max Super Speciality Hospital, Dwarka (Plot 1)",
+      "center": [-555, 224],
+      "angle": 0.65,
+      "width": 96,
+      "depth": 68,
+      "height": 34
+    },
+    "ramlilaMela": {
+      "name": "Dwarka Sector 10 Ramlila Ground & Dussehra Mela",
+      "mainGround": {
+        "center": [-242, 310],
+        "angle": 0.65,
+        "width": 182,
+        "depth": 118
+      },
+      "westGround": {
+        "center": [-472, 134],
+        "angle": 0.65,
+        "width": 196,
+        "depth": 92
+      }
+    },
+    "golokDham": {
+      "name": "Golok Dham (Radha Govind Mandir)",
+      "center": [-60.6, -213.8],
+      "angle": 0.65,
+      "width": 36,
+      "depth": 32
+    },
+    "heroSociety": {
+      "name": "Shiv Shakti / Metro View CGHS (Hero Anchor)",
+      "center": [48, 226],
+      "angle": 0.65,
+      "width": 116,
+      "depth": 92,
+      "skipRadius": 62
+    },
+    "venkteshwaraSchool": {
+      "name": "Venkteshwara International School",
+      "center": [57.1, -24.2],
+      "angle": 0.65,
+      "width": 146,
+      "depth": 118
+    },
+    "bharatVandanaEdge": {
+      "name": "Bharat Vandana Park (Southern Horizon)",
+      "center": [35, 860],
+      "radius": 240
+    }
+  },
+  "centralMarketPlazas": [
+    { "name": "Manish Gauri Plaza", "center": [55, -605], "w": 36, "d": 22, "h": 14.5, "angle": 0.65, "tenants": ["SHAHI DAHI BHALLE", "MANISH GAURI PLAZA", "APOLLO PHARMACY"] },
+    { "name": "Apra Plaza II", "center": [96, -574], "w": 38, "d": 22, "h": 15.5, "angle": 0.65, "tenants": ["STATE BANK OF INDIA", "APRA PLAZA II", "SHAKE BABA"] },
+    { "name": "Aditya Complex", "center": [138, -542], "w": 36, "d": 22, "h": 14.5, "angle": 0.65, "tenants": ["SUBWAY", "BAAP OF ROLLS", "ADITYA COMPLEX"] },
+    { "name": "Odeon Plaza", "center": [24, -646], "w": 36, "d": 22, "h": 15.0, "angle": 0.65, "tenants": ["PINCH OF SPICE", "ODEON PLAZA", "SINGH N MING"] },
+    { "name": "Manish Royal Plaza", "center": [78, -666], "w": 38, "d": 22, "h": 15.0, "angle": 0.65, "tenants": ["CLOVE DENTAL", "SHREE DURGA STUDIO", "HDFC BANK"] },
+    { "name": "Pankaj Arcade II", "center": [122, -634], "w": 38, "d": 22, "h": 15.5, "angle": 0.65, "tenants": ["FIRE N ICE", "PANKAJ ARCADE II", "ROLLS KING"] },
+    { "name": "Anshul Plaza", "center": [164, -602], "w": 36, "d": 22, "h": 14.5, "angle": 0.65, "tenants": ["KHADAK SINGH DA DHABA", "HARISTO PIZZERIA", "MY JIO STORE"] },
+    { "name": "Wadhwa Complex", "center": [108, -694], "w": 34, "d": 20, "h": 14.0, "angle": 0.65, "tenants": ["PUNJAB NATIONAL BANK", "SARDAR JI CHAAP", "PIZZA HUT"] },
+    { "name": "Aggarwal Shopping Centre", "center": [-108, -225], "w": 38, "d": 22, "h": 14.0, "angle": 0.65, "tenants": ["CAFE COFFEE DAY", "AGGARWAL SHOPPING CENTRE", "JAGDAMBA STORE"] },
+    { "name": "Golok Dham Market Plaza", "center": [-148, -196], "w": 34, "d": 20, "h": 13.5, "angle": 0.65, "tenants": ["VI CARE PHARMACY", "GIANI ICE CREAM", "MOTHER DAIRY"] },
+    { "name": "Sector 10 Commercial Strip West", "center": [-212, -395], "w": 42, "d": 22, "h": 14.5, "angle": 0.65, "tenants": ["ICICI BANK", "LENSKART", "BIKANER CHOICE"] },
+    { "name": "Sector 10 Commercial Strip East", "center": [-156, -352], "w": 42, "d": 22, "h": 14.5, "angle": 0.65, "tenants": ["AXIS BANK", "LOOKS SALON", "DOMINO'S PIZZA"] }
+  ],
+  "missingDistrictCentreBuildings": [
+    { "name": "Pinnacle Commercial Tower", "center": [-412, 540], "w": 66, "d": 48, "h": 28, "angle": 0.65, "style": "mall" },
+    { "name": "City Centre Commercial Block A", "center": [-356, 616], "w": 58, "d": 42, "h": 24, "angle": 0.65, "style": "office" },
+    { "name": "City Centre Institutional Block B", "center": [-248, 695], "w": 54, "d": 46, "h": 22, "angle": 0.65, "style": "office" },
+    { "name": "Metro Plaza Commercial SE", "center": [82, 476], "w": 44, "d": 30, "h": 18, "angle": 0.65, "style": "mall" },
+    { "name": "Metro Plaza Office SE-2", "center": [134, 520], "w": 42, "d": 28, "h": 20, "angle": 0.65, "style": "office" },
+    { "name": "District Centre Hospitality East", "center": [232, 622], "w": 52, "d": 38, "h": 24, "angle": 0.65, "style": "office" },
+    { "name": "DDA Institutional Complex South", "center": [-72, 648], "w": 56, "d": 36, "h": 21, "angle": 0.65, "style": "institutional" },
+    { "name": "Sector 10 Commercial Annex", "center": [-542, 434], "w": 64, "d": 52, "h": 24, "angle": 0.65, "style": "cghs" },
+    { "name": "Sector 19 Border CGHS West-1", "center": [-636, 368], "w": 58, "d": 46, "h": 25, "angle": 0.65, "style": "cghs" },
+    { "name": "Sector 19 Border CGHS West-2", "center": [-695, 515], "w": 68, "d": 54, "h": 24, "angle": 0.65, "style": "cghs" },
+    { "name": "Sector 19 Border CGHS South-1", "center": [-538, 620], "w": 64, "d": 52, "h": 26, "angle": 0.65, "style": "cghs" },
+    { "name": "Sector 19 Border CGHS South-2", "center": [-445, 705], "w": 62, "d": 48, "h": 25, "angle": 0.65, "style": "cghs" }
+  ],
+  "societyCompounds": [
+    { "name": "Mass Apartments", "plot": "Plot 24", "center": [-245, -185], "w": 110, "d": 95, "angle": 0.65, "palette": 0 },
+    { "name": "Rohit Apartments", "plot": "Plot 30", "center": [-136, 12], "w": 108, "d": 92, "angle": 0.65, "palette": 1 },
+    { "name": "Gayatri Apartments", "plot": "Plot 27", "center": [-315, -108], "w": 112, "d": 94, "angle": 0.65, "palette": 2 },
+    { "name": "Chandanwari CGHS", "plot": "Plot 8", "center": [265, 225], "w": 116, "d": 96, "angle": 0.65, "palette": 0 },
+    { "name": "Pacific Apartments", "plot": "Plot 39", "center": [155, -265], "w": 118, "d": 96, "angle": 0.65, "palette": 3 },
+    { "name": "Panchsheel Apartments", "plot": "Plot 9", "center": [535, -285], "w": 122, "d": 98, "angle": 0.65, "palette": 1 },
+    { "name": "Amba CGHS", "plot": "Plot 5", "center": [355, -185], "w": 112, "d": 94, "angle": 0.65, "palette": 2 },
+    { "name": "Antriksh Suruchi", "plot": "Plot 31", "center": [295, -455], "w": 124, "d": 98, "angle": 0.65, "palette": 0 },
+    { "name": "Pragjyotishpur CGHS", "plot": "Plot 7", "center": [195, -85], "w": 106, "d": 88, "angle": 0.65, "palette": 3 },
+    { "name": "DMP Apartments", "plot": "Plot 12", "center": [-35, -395], "w": 115, "d": 92, "angle": 0.65, "palette": 1 },
+    { "name": "Saral Apartments", "plot": "Plot 15", "center": [445, 78], "w": 118, "d": 96, "angle": 0.65, "palette": 0 },
+    { "name": "DDA SFS Pocket 1", "plot": "Pocket 1", "center": [695, -45], "w": 135, "d": 115, "angle": 0.65, "palette": 2 }
+  ]
+}

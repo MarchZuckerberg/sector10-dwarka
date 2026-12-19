@@ -98,10 +98,11 @@ const SKY_FRAG = /* glsl */ `
       sky = mix(sky, cloudColor, cloud * (0.09 + 0.08 * (1.0 - uNightAmount)));
     }
 
-    // Below-horizon ground bounce for reflections & environment map
+    // Seamless horizon mist transition below eye-level so ground & fog merge invisibly
     if (elev < 0.0) {
-      float gMix = clamp(-elev * 5.0, 0.0, 1.0);
-      sky = mix(uHorizonColor * 0.72, uGroundColor, gMix);
+      vec3 horizGlow = uHorizonColor * (1.0 + 0.08 * uMieStrength);
+      float gMix = smoothstep(0.0, 0.22, -elev);
+      sky = mix(horizGlow, uGroundColor, gMix);
     }
 
     gl_FragColor = vec4(sky, 1.0);
